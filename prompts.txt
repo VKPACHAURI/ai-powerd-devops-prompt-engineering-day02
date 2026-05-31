@@ -1,0 +1,14 @@
+Prompt 1:
+Explain Docker.
+
+Prompt 2:
+Act as a Senior DevOps Engineer.
+Explain Docker.
+
+Prompt 3:
+Act as a Senior DevOps Engineer.
+Explain Docker networking with examples.
+
+Prompt 4:
+Act as a Senior DevOps Engineer.
+Explain Docker networking in table format.
